@@ -1,1 +1,1 @@
-This page contains information about the models used in the doppler radar project.
+This page contains information about the models used in the Stormalytics project.
