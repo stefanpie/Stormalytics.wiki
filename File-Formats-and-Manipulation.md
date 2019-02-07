@@ -10,6 +10,8 @@ NetCDF File Format for Level 2 Doppler Weather Radar Data:
 
 GeoJSON:
 
+HD5:
+
 ## Tools:
 
 Weather and Climate Toolkit (WCT):
