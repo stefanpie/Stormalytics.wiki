@@ -1,1 +1,1 @@
-This page contains information about the data engineering used in the doppler radar project.
+This page contains information about the data engineering used in the Stormalytics project.
