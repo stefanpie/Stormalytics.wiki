@@ -1,1 +1,1 @@
-This contains information about the front end application for the larger doppler radar project.
+This contains information about the front end application for the larger Stormalytics project.
