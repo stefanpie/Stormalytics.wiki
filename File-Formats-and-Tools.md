@@ -1,4 +1,4 @@
-# File Formats and Manipulation
+# File Formats and Tools
 
 Many different file formats are used in this project to represent data which can be manipulated by different tools. This pages aims to help clarify these different combinations.
 
@@ -25,8 +25,11 @@ HD5:
 ## Tools:
 
 Weather and Climate Toolkit (WCT):
-Useful for viewing numerous weather data and formats, mainly .nc files and Doppler Weather radar data.
+
+Useful for viewing numerous weather data and formats, mainly NetCDF files and Doppler Weather radar data.
 
 Panoply:
+Useful for viewing a tons of different, climate, weather, ocean, and satellite data. Super useful for generating plots / visualizing the data, and seeing how its structured. Great for viewing NetCDF files and associated variables / data arrays.
 
-NetCDF Tool:
+NetCDF Tool and GUI:
+Low level tool used for picking apart NetCDF files. Useful for debugging NetCDF files, viewing low level parameters / descriptions (data type, format, ...) for variables and arrays, and converting between different NetCDF file types / versions. 
