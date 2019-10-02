@@ -28,10 +28,16 @@ HD5:
 
 Useful for viewing numerous weather data and formats, mainly NetCDF files and Doppler Weather radar data.
 
+Link: https://www.ncdc.noaa.gov/wct/
+
 ### Panoply
 
 Useful for viewing a tons of different, climate, weather, ocean, and satellite data. Super useful for generating plots / visualizing the data, and seeing how its structured. Great for viewing NetCDF files and associated variables / data arrays.
 
-### NetCDF Tool and GUI
+Link: https://www.giss.nasa.gov/tools/panoply/
 
-Low level tool used for picking apart NetCDF files. Useful for debugging NetCDF files, viewing low level parameters / descriptions (data type, format, ...) for variables and arrays, and converting between different NetCDF file types / versions. 
+### NetCDF Tools UI
+
+Low level tool used for picking apart NetCDF files. Useful for debugging NetCDF files, viewing low level parameters / descriptions (data type, format, ...) for variables and arrays, and converting between different NetCDF file types / versions.
+
+Link: https://www.unidata.ucar.edu/downloads/netcdf-java/index.jsp
